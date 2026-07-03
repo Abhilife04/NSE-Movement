@@ -1,0 +1,10 @@
+{
+  "name": "nse-momentum-proxy-netlify",
+  "version": "1.0.0",
+  "description": "NSE India proxy as Netlify Functions, for use with the Momentum Terminal dashboard.",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=18"
+  }
+}

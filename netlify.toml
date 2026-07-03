@@ -1,0 +1,18 @@
+[build]
+  publish = "."
+
+[functions]
+  directory = "netlify/functions"
+  node_bundler = "esbuild"
+
+[[redirects]]
+  from = "/api/equity-stockIndices"
+  to = "/.netlify/functions/equity-stockIndices"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/api/historical/cm/equity"
+  to = "/.netlify/functions/historical"
+  status = 200
+  force = true
